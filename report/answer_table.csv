@@ -1,0 +1,13 @@
+﻿question,metric,value,notes
+Q1,delivered_orders_16w,319394,"After removing 1133 exact dupes and 911 test rows"
+Q2,net_gmv_by_city_launch,"Bengaluru: 32609574.01 | Mumbai: 29587226.71 | Gurugram: 17295417.75 | Hyderabad: 17137937.64","Verify REFUNDED sign convention before final CFO sign-off"
+Q3,night_share_pct,16.89,"Share of delivered orders since launch"
+Q4,aov_night_vs_day,"Night: 475.10 | Day: 575.36","INR among delivered orders"
+Q5,on_time_pct_night_vs_day,"Night: 80.30 | Day: 66.57","Delivered orders"
+Q6_Q7,margin_per_order_night,"Hyderabad: -53.18 | Gurugram: -51.44 | Mumbai: -10.05 | Bengaluru: -2.30","Includes INR 2300/store/night fixed cost across zero-order nights"
+Q6_Q7,margin_per_order_day,"Bengaluru: 96.97 | Hyderabad: 97.15 | Mumbai: 97.16 | Gurugram: 97.69","INR per delivered order"
+Q8,night_repeat_rate_pct,85.81,"Customers with 2+ delivered night orders since launch"
+Q9,refund_rate_pct_night_vs_day,"Night: 3.44 | Day: 1.59","GMV basis"
+Q10,exact_dupes_and_test_rows_removed,"1133 exact dupes; 911 test rows","Audit reconciliation from 340249 raw rows"
+Q11,utc_raw_rows,102224,"Normalized to Asia/Kolkata (IST)"
+Q12,experiment_lift_night_orders_per_user,"Control: 0.6550 (13691/20902) | Free Delivery: 0.7524 (15874/21098); +14.87% lift","Causal daytime halo null: p=0.2604 (orders), p=0.1178 (GMV)"
